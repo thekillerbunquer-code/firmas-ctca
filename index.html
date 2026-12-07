@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Firmas Corporativas — Inversiones y Construcciones C.T.C.A.</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4f8;
+      color: #1a1a2e;
+    }
+    header {
+      background: #1B3A6B;
+      color: white;
+      padding: 28px 32px;
+      text-align: center;
+      border-bottom: 4px solid #C8A951;
+    }
+    header h1 { font-size: 1.5rem; letter-spacing: 1px; font-weight: 700; }
+    header p { font-size: 0.85rem; color: #C8A951; margin-top: 6px; letter-spacing: 0.5px; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 32px 16px 60px; }
+
+    .section-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #1B3A6B;
+      border-left: 4px solid #C8A951;
+      padding-left: 12px;
+      margin: 40px 0 16px;
+    }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(27,58,107,0.10);
+      border-top: 3px solid #C8A951;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card .nombre { font-weight: 700; font-size: 0.95rem; color: #1B3A6B; }
+    .card .cargo { font-size: 0.82rem; color: #555; }
+    .card .area { font-size: 0.75rem; font-weight: 600; color: #C8A951; text-transform: uppercase; letter-spacing: 0.5px; }
+    .card .email { font-size: 0.8rem; color: #1B3A6B; word-break: break-all; }
+
+    .btn-copy {
+      margin-top: 4px;
+      background: #1B3A6B;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: background 0.2s;
+      align-self: flex-start;
+    }
+    .btn-copy:hover { background: #C8A951; color: #1B3A6B; }
+    .btn-copy.copied { background: #2e7d32; }
+
+    /* Firma oculta para copiar */
+    .firma-html { display: none; }
+
+    .instrucciones {
+      background: #1B3A6B;
+      color: #e8eef8;
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-top: 48px;
+      font-size: 0.85rem;
+      line-height: 1.8;
+    }
+    .instrucciones h3 { color: #C8A951; margin-bottom: 12px; font-size: 0.95rem; letter-spacing: 1px; }
+    .instrucciones ol { padding-left: 20px; }
+    .instrucciones a { color: #C8A951; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.75rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>INVERSIONES Y CONSTRUCCIONES C.T.C.A.</h1>
+  <p>DIRECTORIO DE FIRMAS CORPORATIVAS · www.inconstruccionesct.com</p>
+</header>
+
+<div class="container">
+
+  <!-- JUNTA DIRECTIVA -->
+  <div class="section-title">Junta Directiva</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="nombre">José Ramón Tovar García</div>
+      <div class="cargo">Presidente</div>
+      <div class="area">Presidencia</div>
+      <div class="email">presidente@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'José Ramón Tovar García', 'Presidente', 'Presidencia', 'presidente@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">David Yoel Ramírez Colón</div>
+      <div class="cargo">Vicepresidente Ejecutivo</div>
+      <div class="area">Vicepresidencia</div>
+      <div class="email">vicepresidente@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'David Yoel Ramírez Colón', 'Vicepresidente Ejecutivo', 'Vicepresidencia', 'vicepresidente@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Canmary Johana Solorzano Blanco</div>
+      <div class="cargo">Directora General</div>
+      <div class="area">Dirección General</div>
+      <div class="email">direccion@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Canmary Johana Solorzano Blanco', 'Directora General', 'Dirección General', 'direccion@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Yelitza del Valle Laya Tovar</div>
+      <div class="cargo">Directora Departamento Jurídico Legal</div>
+      <div class="area">Departamento Legal</div>
+      <div class="email">dptolegalct@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Yelitza del Valle Laya Tovar', 'Directora Departamento Jurídico Legal', 'Departamento Legal', 'dptolegalct@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">José Antonio Rojas Hernández</div>
+      <div class="cargo">Director de Proyectos</div>
+      <div class="area">Dirección de Proyectos</div>
+      <div class="email">proyectos@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'José Antonio Rojas Hernández', 'Director de Proyectos', 'Dirección de Proyectos', 'proyectos@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+  </div>
+
+  <!-- OPERACIONES PETROLERAS -->
+  <div class="section-title">Operaciones Petroleras</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="nombre">Director de Operaciones</div>
+      <div class="cargo">Gerencia de Operaciones</div>
+      <div class="area">Operaciones Petroleras</div>
+      <div class="email">operaciones@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Director de Operaciones', 'Gerencia de Operaciones', 'Operaciones Petroleras', 'operaciones@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Supervisor de Campo</div>
+      <div class="cargo">Supervisión de Campo</div>
+      <div class="area">Operaciones Petroleras</div>
+      <div class="email">supervisorcampo@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Supervisor de Campo', 'Supervisión de Campo', 'Operaciones Petroleras', 'supervisorcampo@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+  </div>
+
+  <!-- ÁREAS TÉCNICAS -->
+  <div class="section-title">Áreas Técnicas</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="nombre">Seguridad Industrial / HSE</div>
+      <div class="cargo">Responsable de Seguridad</div>
+      <div class="area">Depto. HSE</div>
+      <div class="email">seguridad@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Seguridad Industrial / HSE', 'Responsable de Seguridad', 'Depto. HSE', 'seguridad@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Gerente de Ingeniería</div>
+      <div class="cargo">Ingeniería de Pozos</div>
+      <div class="area">Ingeniería</div>
+      <div class="email">ingenieria@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Ingeniería', 'Ingeniería de Pozos', 'Ingeniería', 'ingenieria@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Gerente de Geología / Geofísica</div>
+      <div class="cargo">Depto. Geología</div>
+      <div class="area">Geología y Geofísica</div>
+      <div class="email">geologia@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Geología / Geofísica', 'Depto. Geología', 'Geología y Geofísica', 'geologia@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Gerente de Logística</div>
+      <div class="cargo">Logística y Suministros</div>
+      <div class="area">Logística</div>
+      <div class="email">logistica@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Logística', 'Logística y Suministros', 'Logística', 'logistica@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <!-- NUEVO: TECNOLOGÍA Y SISTEMAS -->
+    <div class="card">
+      <div class="nombre">Gerente de Tecnología</div>
+      <div class="cargo">Tecnología y Sistemas</div>
+      <div class="area">Depto. Tecnología</div>
+      <div class="email">tecnologia@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Tecnología', 'Tecnología y Sistemas', 'Depto. Tecnología', 'tecnologia@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+  </div>
+
+  <!-- ADMINISTRACIÓN Y COMERCIAL -->
+  <div class="section-title">Administración y Comercial</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="nombre">Gerente Administrativo</div>
+      <div class="cargo">Administración y Finanzas</div>
+      <div class="area">Administración</div>
+      <div class="email">administracion@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente Administrativo', 'Administración y Finanzas', 'Administración', 'administracion@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Gerente de Contratos</div>
+      <div class="cargo">Contratos y Licitaciones</div>
+      <div class="area">Contratos</div>
+      <div class="email">contratos@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Contratos', 'Contratos y Licitaciones', 'Contratos', 'contratos@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Gerente de Inversiones</div>
+      <div class="cargo">Relaciones con Inversores</div>
+      <div class="area">Inversiones</div>
+      <div class="email">inversiones@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Gerente de Inversiones', 'Relaciones con Inversores', 'Inversiones', 'inversiones@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+  </div>
+
+  <!-- CONTACTO CORPORATIVO -->
+  <div class="section-title">Contacto Corporativo</div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="nombre">Atención Corporativa</div>
+      <div class="cargo">Contacto General</div>
+      <div class="area">Contacto</div>
+      <div class="email">contacto@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Atención Corporativa', 'Contacto General', 'Contacto', 'contacto@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+    <div class="card">
+      <div class="nombre">Correo Institucional</div>
+      <div class="cargo">Comunicaciones Institucionales</div>
+      <div class="area">Institucional</div>
+      <div class="email">inconstruccionesct@inconstruccionesct.com</div>
+      <button class="btn-copy" onclick="copiarFirma(this, 'Correo Institucional', 'Comunicaciones Institucionales', 'Institucional', 'inconstruccionesct@inconstruccionesct.com')">Copiar firma</button>
+    </div>
+
+  </div>
+
+  <!-- INSTRUCCIONES -->
+  <div class="instrucciones">
+    <h3>¿CÓMO USAR TU FIRMA?</h3>
+    <ol>
+      <li>Haz clic en <strong>Copiar firma</strong> en tu tarjeta.</li>
+      <li>Abre tu correo en <a href="https://mail.hostinger.com" target="_blank">mail.hostinger.com</a></li>
+      <li>Ve a <strong>Configuración → Identidades</strong></li>
+      <li>Pega la firma en el campo de firma HTML.</li>
+      <li>Guarda los cambios.</li>
+    </ol>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Inversiones y Construcciones C.T.C.A. · www.inconstruccionesct.com
+</footer>
+
+<script>
+function generarFirmaHTML(nombre, cargo, area, email) {
+  return `<table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,sans-serif;font-size:13px;color:#1a1a2e;min-width:320px;">
+  <tr>
+    <td style="padding-right:16px;border-right:3px solid #C8A951;vertical-align:middle;padding-right:16px;">
+      <div style="font-weight:700;font-size:15px;color:#1B3A6B;">${nombre}</div>
+      <div style="font-size:12px;color:#555;margin-top:2px;">${cargo}</div>
+      <div style="font-size:11px;color:#C8A951;font-weight:700;margin-top:2px;text-transform:uppercase;letter-spacing:0.5px;">${area}</div>
+    </td>
+    <td style="padding-left:16px;vertical-align:middle;">
+      <div style="font-size:12px;color:#1B3A6B;">📧 <a href="mailto:${email}" style="color:#1B3A6B;text-decoration:none;">${email}</a></div>
+      <div style="font-size:12px;color:#555;margin-top:3px;">🌐 <a href="https://www.inconstruccionesct.com" style="color:#555;text-decoration:none;">www.inconstruccionesct.com</a></div>
+      <div style="margin-top:6px;font-size:10px;color:#1B3A6B;font-weight:700;letter-spacing:1px;">INVERSIONES Y CONSTRUCCIONES C.T.C.A.</div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding-top:8px;">
+      <div style="height:2px;background:linear-gradient(to right,#1B3A6B,#C8A951);border-radius:2px;"></div>
+    </td>
+  </tr>
+</table>`;
+}
+
+function copiarFirma(btn, nombre, cargo, area, email) {
+  const html = generarFirmaHTML(nombre, cargo, area, email);
+  const blob = new Blob([html], { type: 'text/html' });
+  const item = new ClipboardItem({ 'text/html': blob });
+  navigator.clipboard.write([item]).then(() => {
+    btn.textContent = '✓ Copiada';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Copiar firma';
+      btn.classList.remove('copied');
+    }, 2500);
+  }).catch(() => {
+    // Fallback para móviles
+    navigator.clipboard.writeText(html).then(() => {
+      btn.textContent = '✓ Copiada';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = 'Copiar firma';
+        btn.classList.remove('copied');
+      }, 2500);
+    });
+  });
+}
+</script>
+
+</body>
+</html>
